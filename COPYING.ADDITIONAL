@@ -1,0 +1,14 @@
+Copyright (c) 2026 thearrogantdev
+
+Additional Permission under GNU AGPL version 3 section 7 (ObjectBox Linking Exception)
+
+If you modify this Program, or any covered work, by linking or combining it
+with ObjectBox (libobjectbox / objectbox-c), containing parts covered by the
+terms of the ObjectBox Binary License and the Apache License, Version 2.0, the
+licensors of this Program grant you additional permission to convey the
+resulting work. Corresponding Source for a non-source form of such a
+combination shall include the source code for the parts of ObjectBox used as
+well as that of the covered work, insofar as source code is publicly available
+under an open-source license (such as the objectbox-c headers and bindings),
+and does not require inclusion of the proprietary libobjectbox runtime library
+source code under section 1 or section 6 of the GNU AGPL version 3.
